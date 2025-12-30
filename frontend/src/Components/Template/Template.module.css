@@ -1,0 +1,119 @@
+
+.mainColor{
+  color: #6c28d9;
+}
+.mainBgColor {
+  background-color: #6c28d9;;
+  color: #fff;
+}
+.btnColor {
+  color: white;
+  border-color: #6c28d9;
+  background-color: transparent;
+}
+.btnhover {
+  transition: all 0.3s ease;
+}
+
+.btnhover:hover {
+  background-color: #6c28d9;
+  color: #fff;
+}
+
+.textColor {
+  color: #adb5bd;
+}
+
+.myInput {
+  background-color: #212529;
+  color: #fff;
+  border: 1px solid #495057;
+  border-radius: 4px;
+}
+
+.myInput::placeholder {
+  color: #6c757d;
+}
+
+.border {
+  border-radius: 12px;
+  border: 1px solid #343a40;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.modal-overlay {
+  backdrop-filter: blur(3px);
+}
+
+.modal-content {
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+.list-group-item {
+  background-color: #212529;
+  color: #fff;
+  border: 1px solid #343a40;
+}
+
+.list-group-item button {
+  border: none;
+  background: transparent;
+  color: #ff6b6b;
+}
+
+.fa-solid {
+  color: #6c28d9;;
+}
+
+.preview {
+  background-color: #212529;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.badge_light_success {
+  background-color: #d1e7dd !important; 
+  color: #0f5132 !important;
+}
+
+.badge_light_danger {
+  background-color: #f8d7da !important; 
+  color: #9e3e46 !important;
+}
+
+.badge_light_warning {
+  background-color: #fff3cd !important; 
+  color: #664d03 !important;
+}
+
+.tableFadeIn {
+  animation: tableSlideIn 0.5s ease-out;
+}
+
+@keyframes tableSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.emptyFstateFadeIn {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,45 @@
+.mainBgColor {
+  background-color: #6c28d9;
+  transition: background-color 0.3s ease;
+}
+.mainColor {
+  color: #6c28d9;
+}
+.btnColor {
+  color: white;
+  border-color: #6c28d9;
+  background-color: transparent;
+}
+.btnColor:hover {
+  color: #fff;
+  background-color: #6c28d9;
+  border-color: #6c28d9;
+}
+nav .navbar {
+  border-bottom: solid 1px red !important;
+}
+
+.btnhover:hover {
+  background-color: #471991;
+}
+.textColor {
+  color: rgba(211, 211, 211, 0.8);
+}
+.border {
+  border: 1px solid rgba(211, 211, 211, 0.1);
+  border-radius: 6px;
+}
+.myInput {
+  color: #ffffff;
+  background-color: transparent;
+  border: 1px solid rgba(211, 211, 211, 0.3);
+  border-radius: 6px;
+}
+.myInput::placeholder {
+  color: #d3d3d3;
+  opacity: 0.5;
+}
+.myInput:focus {
+  background-color: black;
+  color: #ffffff;
+}

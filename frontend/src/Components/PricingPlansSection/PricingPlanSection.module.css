@@ -1,0 +1,90 @@
+.subscriptionSection {
+  margin-bottom: 30px;
+}
+
+.sectionTitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.sectionSubtitle {
+  color: #aaa;
+  margin-bottom: 24px;
+}
+
+.plansGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.planCard {
+  background: linear-gradient(180deg, #1e1e2f, #151522);
+  border: 1px solid #2a2a3d;
+  border-radius: 16px;
+  padding: 24px;
+  color: #fff;
+  position: relative;
+}
+
+.planCard h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 16px 0;
+}
+
+.price span {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.features li {
+  margin-bottom: 10px;
+  color: #ccc;
+}
+
+.btnPrimary {
+  width:30% ;
+  background: #6c28d9;
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btnOutline {
+  background: transparent;
+  border: 1px solid  #6c28d9;
+  color: #6c28d9;
+  padding: 10px 16px;
+  border-radius: 10px;
+}
+
+.popularBadge,
+.badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: #6c28d9;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.activePlan {
+  max-width: 420px;
+}

@@ -1,0 +1,45 @@
+
+
+.mainBgColor{
+  background-color: #6c28d9;
+  transition: background-color 0.3s ease
+}
+.mainColor{
+  color: #6c28d9;
+}
+.btnColor {
+  color: white;
+  border-color: #6c28d9;
+  background-color: transparent;
+}
+
+.btnColor:hover {
+  color: #fff;
+  background-color: #6c28d9;
+  border-color: #6c28d9;
+}
+.border{
+        border: 1px solid rgba(211, 211, 211, 0.1);
+  border-radius: 6px;  
+}
+.textColor{
+    color:rgba(211, 211, 211, 0.8);
+}
+
+
+.tableFadeIn {
+  animation: tableSlideIn 0.5s ease-out;
+}
+
+@keyframes tableSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+

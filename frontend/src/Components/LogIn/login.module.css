@@ -1,0 +1,84 @@
+
+
+.myInput:-webkit-autofill,
+.myInput:-webkit-autofill:hover,
+.myInput:-webkit-autofill:focus,
+.myInput:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px #212529 inset !important;
+  -webkit-text-fill-color: #ffffff !important;
+  caret-color: #ffffff;
+}
+.loginPage {
+  background-color: black;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.loginForm {
+  background-color:black;
+  padding: 20px;
+  border-radius:10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  width: 40%;
+  border:1px solid rgba(211, 211, 211, 0.3)
+}
+.mainBgColor{
+  background-color: #6c28d9;
+  transition: background-color 0.3s ease
+}
+.mainColor{
+  color: #6c28d9;
+}
+.myInput {
+  
+    color: #ffffff !important;
+ background-color:  #212529 !important;
+   border: 1px solid rgba(211, 211, 211, 0.3);
+  border-radius: 6px;        
+      
+}
+.myInput:focus{
+     background-color: #212529 !important;
+     color: #ffffff !important;
+      box-shadow: 0 0 0 0.2rem rgba(108, 40, 217, 0.25);
+  border-color: #6c28d9;
+    
+}
+.myInput::placeholder {
+  color:#d3d3d3 !important; 
+  opacity: .5;   
+}
+.myInput:hover {
+  border-color: #6c28d9;
+}
+.loginBtn:hover{
+background-color: #471991;
+}
+
+.passwordWrapper {
+  position: relative;
+
+}
+
+.passwordWrapper input {
+  padding-right: 50px; 
+}
+
+.eyeButton {
+  position: absolute;
+  right: 10px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  z-index: 10;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.eyeButton:hover {
+  opacity: 0.7;
+}

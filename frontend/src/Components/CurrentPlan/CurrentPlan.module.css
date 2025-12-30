@@ -1,0 +1,101 @@
+
+.subscriptionSection {
+  margin-bottom: 40px;
+}
+.sectionTitle {
+  font-size: 26px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+
+.planCard {
+  background: linear-gradient(180deg, #1e1e2f 0%, #151522 100%);
+  border: 1px solid #2a2a3d;
+  border-radius: 16px;
+  padding: 24px;
+  color: #ffffff;
+  position: relative;
+}
+
+
+.activePlan {
+  max-width: 420px;
+}
+
+
+.planHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.planHeader h3 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+
+.badge {
+  background: #6c28d9;
+  color: #fff;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+
+.price {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 18px 0;
+}
+
+.price span {
+  font-size: 14px;
+  color: #aaaaaa;
+}
+.features {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.features li {
+  margin-bottom: 10px;
+  color: #cccccc;
+  font-size: 14px;
+}
+
+
+.planFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+
+.expiry {
+  font-size: 13px;
+  color: #aaaaaa;
+}
+
+
+.btnOutline {
+  background: transparent;
+  border: 1px solid  #6c28d9;
+  color:  #6c28d9;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btnOutline:hover {
+  background:  #6c28d9;
+  color: #ffffff;
+}

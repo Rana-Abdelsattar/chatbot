@@ -1,0 +1,110 @@
+ /* .container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: "#e6f4ea";
+    padding: 20px;
+    animation: "fadeIn 0.5s";
+  }
+  .card {
+      background-color: #fff;
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    text-align: center;
+    max-width: 400px;
+    width: 70%;
+    animation: scaleUp 0.5s;
+  }
+  title {
+    color: #28a745;
+    margin: 20px 0;
+    font-size: 24px;
+  }
+  .message{
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: #333;
+  }
+  button{
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: "none";
+    cursor: "pointer";
+    background-color: #28a745;
+    color: #fff;
+    font-weight: bold;
+    transition: 0.3s;
+  } */
+
+
+
+  .container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #e6f4ea;
+  padding: 20px;
+  animation: fadeIn 0.5s;
+}
+
+.card {
+  background-color: #fff;
+  padding: 50px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  text-align: center;
+  max-width: 400px;
+  width: 70%;
+  animation: scaleUp 0.5s;
+}
+
+.title {
+  color: #28a745;
+  margin: 20px 0;
+  font-size: 24px;
+}
+
+.message {
+  font-size: 16px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.button {
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: #28a745;
+  color: #fff;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background-color: #218838;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleUp {
+  from {
+    transform: scale(0.9);
+  }
+  to {
+    transform: scale(1);
+  }
+}

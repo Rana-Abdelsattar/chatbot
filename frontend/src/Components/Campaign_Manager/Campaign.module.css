@@ -1,0 +1,114 @@
+.mainBgColor{
+  background-color: #6c28d9;
+  transition: background-color 0.3s ease
+}
+.mainColor{
+  color: #6c28d9;
+}
+.btnColor {
+  color: white;
+  border-color: #6c28d9;
+  background-color: transparent;
+}
+
+.btnColor:hover {
+  color: #fff;
+  background-color: #6c28d9;
+  border-color: #6c28d9;
+}
+.border{
+        border: 1px solid rgba(211, 211, 211, 0.1);
+  border-radius: 6px;  
+}
+.textColor{
+    color:rgba(211, 211, 211, 0.8);
+}
+.myInput {
+  
+    color: #ffffff;
+  background-color: transparent; 
+   border: 1px solid rgba(211, 211, 211, 0.3);
+  border-radius: 6px;        
+      
+}
+
+.myInput::placeholder {
+  color:#d3d3d3 ; 
+  opacity: .5;   
+}
+.myInput:focus{
+    background-color: black;
+    /* color:#d3d3d3  ; */
+    color: #ffffff
+    
+}
+.btnhover:hover{
+    background-color: #471991;
+}
+.cardColor{
+    background-color: #09090b;
+}
+
+/* =============== */
+.customFileInput::-webkit-file-upload-button {
+  visibility: hidden;
+}
+
+.customFileInput::before {
+  content: "Choose File";
+  display: inline-block;
+  color:white;
+  font-size: 18px;
+}
+
+.customFileInput:hover::before {
+  color: #fff;
+}
+
+.customFileInput {
+  cursor: pointer;
+    color: #ffffff;
+   border: 1px solid rgba(211, 211, 211, 0.3);
+}
+.customFileInput:focus {
+  color: #ffffff;
+  background-color: #212529;
+}
+
+.metaPreview {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.metaHeader {
+  background-color: #e6f7ff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.metaBody {
+  background-color: #f0f0f0;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.metaFooter {
+  background-color: #f5f5f5;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.metaButton {
+  background-color: #471991;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  margin-top: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}

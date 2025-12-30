@@ -1,0 +1,112 @@
+
+.checkoutPage {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #000; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.checkoutCard {
+  background-color: #1f1f1f; 
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  width: 70%;
+  margin: auto;
+  color: #e5e5e5; 
+  font-family: 'Inter', sans-serif;
+}
+
+/* title */
+.checkoutCard h3 {
+  color: #a855f7; /* purple */
+font-size: 40px;
+font-weight: bold;
+}
+
+/* HyperPay container */
+.wpwl-container {
+  width: 80%;
+  margin: auto !important;
+}
+
+/* payment card (HyperPay form) */
+.wpwl-form-card {
+  background-color: #2a2a2a; 
+  padding: 24px;
+  margin: auto !important;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* labels  */
+.wpwl-label {
+  color: #f3f3f3;
+  margin-bottom: 3px;
+}
+
+/* inputs  */
+.wpwl-control {
+  background-color: #3a3a3a !important;
+  color: #f3f3f3 !important;
+  border: 1px solid #555 !important;
+  border-radius: 6px;
+  padding: 8px 12px; 
+  margin-bottom: 18px;
+  font-size: 14px !important; 
+  height: 40px !important; 
+  box-sizing: border-box;
+}
+
+/* pay button */
+.wpwl-button-pay {
+  background-color: #a855f7 !important; 
+  color: #fff !important;
+  font-weight: bold;
+  border-radius: 8px;
+  padding: 0 18px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.wpwl-button-pay:hover {
+  background-color: #9333ea !important; 
+}
+
+.wpwl-form-card * {
+  box-shadow: none !important;
+}
+
+.btnColor {
+  color: white;
+  border-color: #9333ea;
+  background-color: transparent;
+}
+.btnColor:hover {
+  color: #fff;
+  background-color:#9333ea;
+  border-color:#9333ea;
+}
+
+/* show card brand logos */
+.wpwl-brand,
+.wpwl-brand-VISA,
+.wpwl-brand-MASTER,
+.wpwl-brand-AMEX {
+  display: block !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  filter: none !important;
+}
+
+/* force VISA logo visibility */
+.wpwl-brand-VISA {
+  filter: none !important;
+}
+.wpwl-brand-VISA {
+  filter: brightness(1.2) contrast(1.2);
+}
+
